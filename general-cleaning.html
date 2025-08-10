@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>General Cleaning Services</title>
+  <style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: black;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.logo img {
+    width: 50px;
+    height: auto;
+}
+
+.logo span {
+    font-size: 0.9em;
+    margin-top: 5px;
+    color: #00bfff;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    color: #e0e0e0;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 8px 12px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    border-radius: 5px;
+}
+
+nav ul li a:hover {
+    background-color: #00bfff;
+    color: #222;
+}
+
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.image-container {
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    text-align: center;
+    padding-bottom: 20px;
+    background: white;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.image-container img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+    border-radius: 8px;
+}
+
+.image-container:hover {
+    transform: translateY(-5px);
+}
+
+.image-container:hover img {
+    transform: scale(1.05);
+}
+
+.description {
+    margin: 0.5rem 0;
+    font-size: 0.95rem;
+}
+
+.price {
+    color: #ffcc00;
+    font-weight: bold;
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.book-btn {
+    display: block;
+    width: 140px;
+    margin: 15px auto;
+    padding: 10px;
+    background-color: #0c2461;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 6px;
+    text-align: center;
+    transition: background 0.3s;
+}
+
+.book-btn:hover {
+    background-color: #00274d;
+}
+
+.cart-icon {
+    position: relative;
+    font-size: 24px;
+    color: white;
+    cursor: pointer;
+}
+
+.cart-count {
+    position: absolute;
+    top: -5px;
+    right: -10px;
+    background: red;
+    color: white;
+    font-size: 14px;
+    padding: 2px 6px;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+.back-btn {
+    display: block;
+    width: 150px;
+    margin: 20px auto;
+    padding: 10px 15px;
+    text-align: center;
+    background-color: #0c2461;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.back-btn:hover {
+    background-color: #333;
+}
+
+footer {
+    margin-top: 30px;
+    padding: 20px 0;
+    background-color: #222;
+    color: white;
+    text-align: center;
+    font-size: 14px;
+}
+
+.footer-extra {
+    background-color: #222;
+    color: white;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    text-align: left;
+}
+
+.footer-extra h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #4CAF50;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.footer-extra p,
+.footer-extra a {
+    font-size: 14px;
+    color: #ccc;
+    line-height: 1.6;
+    text-decoration: none;
+}
+
+.footer-extra a:hover {
+    text-decoration: underline;
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+        <img src="logo.png" alt="HouseKeeping Logo">
+        <span>HouseKeeping</span>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="dd.html">Our Services</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+
+            <li><a href="Coupons.html">Coupons</a></li>
+            <li><a href="submit.html">Contact Us</a></li>
+            <li>
+                <a href="cart.html" class="cart-icon">
+                    🛒 <span class="cart-count">0</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+  </header>
+  <div class="container">
+    <h1>General Cleaning Services</h1>
+    <p>Explore our professional General cleaning services to maintain hygiene and cleanliness in your home.</p>
+    
+    <div class="image-grid">
+      <!-- 10 services (unchanged) -->
+      <!-- Content is exactly as you wrote it -->
+      <!-- No changes here -->
+      <!-- Keeping your existing HTML intact -->
+      <div class="image-container" data-name="Dusting & Surface Cleaning" data-price="800">
+        <img src="https://cleancouturellc.com/wp-content/uploads/2024/10/General-Cleaning-1-1-1024x683.webp" alt="Dusting & Surface Cleaning">
+        <p class="description">Dusting and surface cleaning to remove allergens.</p>
+        <div class="price">₹800 per hour</div>
+        <a href="#" class="book-btn">Book Now</a>
+      </div>
+      <div class="image-container" data-name="Vacuuming & Mopping" data-price="800">
+        <img src="https://ecoglowcleaning.com/wp-content/uploads/2022/11/Cleaning-service-employees-wit-1200x675.jpg" alt="Vacuuming & Mopping">
+        <p class="description">Vacuuming and mopping for spotless floors.</p>
+        <div class="price">₹800 per hour</div>
+        <a href="#" class="book-btn">Book Now</a>
+      </div>
+      <div class="image-container" data-name="Deep Cleaning" data-price="1000">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIwAyeBS3PjhSoNUx3AWrIMF-ISfpZgMkBCSLw1_789Qh1n4bT6lAWhUf2Uoojj0Ji8NQ&usqp=CAU"" alt="Bathroom Cleaning">
+        <p class="description">Deep cleaning and sanitization of bathrooms.</p>
+        <div class="price">₹1000 per session</div>
+        <a href="#" class="book-btn">Book Now</a>
+      </div>
+      <div class="image-container" data-name="Degreasing and sanitization" data-price="1200">
+        <img src="https://www.paulscleaningmelbourne.com.au/wp-content/uploads/2020/12/domestic-cleaning-services-in-melbourne.jpg" alt="Kitchen Cleaning">
+        <p class="description">Degreasing and sanitization of kitchen surfaces.</p>
+        <div class="price">₹1200 per session</div>
+        <a href="#" class="book-btn">Book Now</a>
+      </div>
+      <div class="image-container" data-name="Window Cleaning" data-price="900">
+        <img src="https://img.iproperty.com.my/angel/750x1000-fit/wp-content/uploads/sites/2/2021/03/professional-house-cleaning-services-malaysia.jpg" alt="Window Cleaning">
+        <p class="description">Interior and exterior window cleaning.</p>
+        <div class="price">₹900 per session</div>
+        <a href="#" class="book-btn">Book Now</a>
+      </div>
+      <div class="image-container" data-name="Carpet Shampooing" data-price="1500">
+        <img src="https://www.cleaningservicesmalaysia.com/wp-content/uploads/2023/06/House-Cleaning-In-Petaling-Jaya.jpg" alt="Carpet Shampooing">
+        <p class="description">Deep cleaning of carpets using shampooing method.</p>
+        <div class="price">₹1500 per session</div>
+        <a href="#" class="book-btn">Book Now</a>
+      </div>
+      <div class="image-container" data-name="Sofa & Upholstery Cleaning" data-price="1300">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBUWhUanvuwpZEqe33xi0f52q2vQ4YpE1CnG0faQQF6jrb6I3BUHJuLciEERQZuLoZ2xI&usqp=CAU" alt="Sofa & Upholstery Cleaning">
+        <p class="description">Professional sofa and upholstery cleaning.</p>
+        <div class="price">₹1300 per session</div>
+        <a href="#" class="book-btn">Book Now</a>
+      </div>
+      <div class="image-container" data-name="Mattress Cleaning" data-price="1100">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrAlN8fXO0HApgqSJXnScHG9M9_rlVFuo2ErI7o286cZrjV-95X1neE4uWIuILeuopKkc&usqp=CAU" alt="Mattress Cleaning">
+        <p class="description">Removal of dust mites and allergens from mattresses.</p>
+        <div class="price">₹1100 per session</div>
+        <a href="#" class="book-btn">Book Now</a>
+      </div>
+      <div class="image-container" data-name="Wall Cleaning" data-price="950">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw0Mkqb2ze5oaqLbBumyRN8ylttsfGWivt1VmeR1XsqTsvZoHCehCbFLEztI0DM0iINhQ&usqp=CAU" alt="Wall Cleaning">
+        <p class="description">Cleaning of walls to remove stains and dust.</p>
+        <div class="price">₹950 per session</div>
+        <a href="#" class="book-btn">Book Now</a>
+      </div>
+      <div class="image-container" data-name="Ceiling Fan & Light Cleaning" data-price="700">
+        <img src="https://www.cleaningservicesmalaysia.com/wp-content/uploads/2023/06/House-Cleaning-In-Petaling-Jaya.jpg" alt="Ceiling Fan & Light Cleaning">
+        <p class="description">Cleaning of ceiling fans and light fixtures.</p>
+        <div class="price">₹700 per session</div>
+        <a href="#" class="book-btn">Book Now</a>
+      </div>
+    </div>
+
+<a href="dd.html" class="back-btn">← Back to Home</a>
+</div>
+ 
+  <script>
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    function updateCartCount() {
+      document.querySelector(".cart-count").innerText = cart.length;
+    }
+
+    updateCartCount();
+
+    document.querySelectorAll(".book-btn").forEach(button => {
+      button.addEventListener("click", function (e) {
+        e.preventDefault();
+        let container = this.closest(".image-container");
+        let serviceName = container.getAttribute("data-name");
+        let price = parseInt(container.getAttribute("data-price"));
+
+        let service = {
+          name: serviceName,
+          price: price,
+          qty: 1
+        };
+
+        cart.push(service);
+        localStorage.setItem("cart", JSON.stringify(cart));
+        updateCartCount();
+        alert(`${serviceName} added to cart!`);
+      });
+    });
+  </script>
+  <footer>
+    <p>&copy; 2025 HouseKeeping. All rights reserved.</p>
+</footer>
+
+<!-- Additional Footer Section -->
+<div class="footer-extra">
+    <div>
+        <h3>Support</h3>
+        <p>Email: <a href="mailto:support@cksk.com">support@cksk.com</a></p>
+    </div>
+
+    <div>
+        <h3>Main Office</h3>
+        <p>Vignan's Nirula institute of Technolopgy and science for Women
+<br>
+Pedapalakaluru,Guntur.</p>
+    </div>
+
+    <div>
+        <h3>Apps</h3>
+        <p><a href="#">iPhone App</a> | <a href="#">Android App</a></p>
+    </div>
+
+    <div>
+        <h3>Helpful Links</h3>
+        <p><a href="dd.html">Services</a></p>
+        <p><a href="aboutus.html">How it Works</a></p>
+        <p><a href="aboutus.html">About</a></p>
+        <p><a href="submit.html">Contact</a></p>
+        <p><a href="#">Join Us</a></p>
+        <p><a href="#login">Login</a></p>
+    </div>
+</div>
+
+</body>
+</html>

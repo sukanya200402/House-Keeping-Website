@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Housekeeping Services</title>
+    <style>
+/* General Reset & Base Styles */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+         body { 
+            font-family: Arial, sans-serif; 
+            background-image: url('https://www.shutterstock.com/shutterstock/photos/2330131273/display_1500/stock-photo-housework-or-house-keeping-service-female-cleaning-dust-in-toilet-cleaning-agency-small-business-2330131273.jpg'); 
+            background-size: cover; 
+            background-position: center; 
+            background-repeat: no-repeat; 
+            color: #333; 
+            min-height: 100vh; 
+            position: relative; 
+        }
+
+        /* Header Navigation */
+        header { display: flex; justify-content: space-between; align-items: center; padding: 10px 20px; background-color: black; }
+        .logo { display: flex; align-items: center; }
+        .logo img { height: 40px; margin-right: 10px; }
+        .logo span { color: white; font-size: 20px; }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { color: white; text-decoration: none; font-size: 18px; }
+        nav ul li a:hover { text-decoration: underline; }
+        .hero {
+            text-align: center;
+            color: #fff;
+            padding: 150px 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+            flex-grow: 1;
+        }
+
+        .hero h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.2em;
+            margin-bottom: 30px;
+        }
+
+        .cta-button {
+            background-color: #00bfff;
+            color: #222;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background-color: #0080c0;
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            padding: 10px 20px;
+            width: 100%;
+            position: relative;
+            text-align: center;
+        }
+
+        .next-button-container {
+            text-align: center;
+            margin-top: auto;
+            margin-bottom: 20px;
+        }
+
+        .next-button {
+            display: block;
+            margin: 0 auto 10px;
+            background-color: #00bfff;
+            color: #222;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1em;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .next-button:hover {
+            background-color: #0080c0;
+        }
+
+        .cart-icon {
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -5px;
+            right: -10px;
+            background: red;
+            color: white;
+            font-size: 14px;
+            padding: 2px 6px;
+            border-radius: 50%;
+        }
+        .footer-extra {
+            background-color: #222;
+            color: white;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            text-align: left;
+        }
+
+        .footer-extra h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            border-bottom: 2px solid #4CAF50;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .footer-extra p,
+        .footer-extra a {
+            font-size: 14px;
+            color: #ccc;
+            line-height: 1.6;
+            text-decoration: none;
+        }
+
+        .footer-extra a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            padding: 10px 0;
+            width: 100%;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="logo.png" alt="HouseKeeping Logo">
+            <span>HouseKeeping</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="dd.html">Our Services</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="Coupons.html">Coupons</a></li>
+                <li><a href="submit.html">Contact Us</a></li>
+                <li>
+                    <a href="cart.html" class="cart-icon">
+                        🛒 <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>Welcome to Housekeeping Services</h1>
+        <p>Reliable and professional housekeeping services at your doorstep.</p>
+        <button class="cta-button" id="HowItWorksBtn">How it Works</button>
+        <button class="cta-button" id="bookCleaningBtn">Book a Cleaning</button>
+    </div>
+
+
+    <footer>
+        <p>&copy; 2025 HouseKeeping. All rights reserved.</p>
+    </footer>
+
+    <div class="footer-extra">
+        <div>
+            <h3>Support</h3>
+            <p>Email: <a href="mailto:support@cksk.com">support@cksk.com</a></p>
+        </div>
+
+        <div>
+            <h3>Main Office</h3>
+            <p>Vignan's Nirula institute of Technolopgy and science for Women
+                <br>
+                Pedapalakaluru,Guntur.</p>
+        </div>
+
+        <div>
+            <h3>Apps</h3>
+            <p><a href="#">iPhone App</a> | <a href="#">Android App</a></p>
+        </div>
+
+        <div>
+            <h3>Helpful Links</h3>
+            <p><a href="dd.html">Services</a></p>
+            <p><a href="aboutus.html">How it Works</a></p>
+            <p><a href="aboutus.html">About</a></p>
+            <p><a href="submit.html">Contact</a></p>
+            <p><a href="#">Join Us</a></p>
+            <p><a href="#login">Login</a></p>
+        </div>
+    </div>
+
+
+    <script>
+        document.getElementById('HowItWorksBtn').addEventListener('click', function() {
+            window.location.href = 'howitworks.html';
+        });
+
+        document.getElementById('bookCleaningBtn').addEventListener('click', function() {
+            window.location.href = 'login.html';
+        });
+
+     
+
+        let cart = JSON.parse(localStorage.getItem("cart")) || [];
+        const cartCount = document.querySelector(".cart-count");
+
+        function updateCartCount() {
+            cartCount.textContent = cart.length;
+        }
+
+        updateCartCount();
+
+        document.querySelectorAll(".book-btn").forEach(button => {
+            button.addEventListener("click", function () {
+                let item = this.parentElement;
+                let service = {
+                    name: item.getAttribute("data-name"),
+                    price: item.getAttribute("data-price"),
+                    qty: 1
+                };
+                cart.push(service);
+                localStorage.setItem("cart", JSON.stringify(cart));
+                updateCartCount();
+                alert("Service added to cart!");
+            });
+        });
+
+        function showForm(formType, action) {
+            alert(`${formType} ${action} form submitted successfully!`);
+        }
+
+        let feedbackForm = document.getElementById('feedbackForm');
+        if (feedbackForm) {
+            feedbackForm.addEventListener('submit', function(event) {
+                event.preventDefault();
+                alert('Your feedback has been successfully submitted!');
+
+                const name = document.getElementById('name').value;
+                const maidWork = document.getElementById('maidWork').value;
+                const description = document.getElementById('description').value;
+                let ratingInput = document.querySelector('input[name="rating"]:checked');
+                let rating = ratingInput ? ratingInput.value : "No rating selected";
+
+                console.log(`Name: ${name}, Maid Work: ${maidWork}, Description: ${description}, Rating: ${rating}`);
+
+                feedbackForm.style.display = 'none';
+                document.getElementById('successMessage').style.display = 'block';
+            });
+        }
+
+    </script>
+</body>
+</html>

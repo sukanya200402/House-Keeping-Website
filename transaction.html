@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cleaning Service Booking & Payment (All-in-One)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: skyblue;
+            text-align: center;
+            color: white;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+            background-color: black;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        .logo img {
+            height: 40px;
+            margin-right: 10px;
+        }
+        .logo span {
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        nav ul li {
+            margin-left: 20px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            max-width: 550px;
+            margin: 60px auto;
+            padding: 30px;
+            background: rgba(255,255,255,0.2);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+            border-radius: 20px;
+            backdrop-filter: blur(15px);
+        }
+        #paymentMethod {
+            width: 90%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 2px solid #00aaff;
+            border-radius: 8px;
+            font-size: 16px;
+            background: rgba(255,255,255,0.2);
+            color: blue;
+            outline: none;
+            cursor: pointer;
+        }
+        input, select {
+            width: 90%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 2px solid #00aaff;
+            border-radius: 8px;
+            font-size: 16px;
+            background: rgba(255,255,255,0.2);
+            color: white;
+            outline: none;
+        }
+        input::placeholder {
+            color: rgba(255, 255, 255, 0.7);
+        }
+        .btn {
+            display: inline-block;
+            padding: 14px 30px;
+            margin-top: 15px;
+            text-decoration: none;
+            border-radius: 12px;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            border: none;
+            color: white;
+            background: #005f99;
+        }
+        .btn:hover {
+            background: #004070;
+        }
+        .maid-card {
+            background: rgba(255, 255, 255, 0.25);
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 15px;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            transition: transform 0.3s;
+        }
+        .maid-card:hover {
+            transform: scale(1.05);
+        }
+        .maid-card img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            border: 3px solid #00aaff;
+            margin-right: 15px;
+        }
+        .maid-details {
+            text-align: left;
+            flex: 1;
+        }
+        .maid-details p {
+            margin: 5px 0;
+            font-size: 16px;
+            color: #f0f0f0;
+        }
+        .cart-icon {
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+            position: relative;
+        }
+        .cart-count {
+            position: absolute;
+            top: -5px;
+            right: -10px;
+            background: red;
+            color: white;
+            font-size: 14px;
+            padding: 2px 6px;
+            border-radius: 50%;
+        }
+        #qrCode {
+            margin: 30px auto 20px auto;
+            background: #fff;
+            padding: 18px;
+            border-radius: 18px;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="logo.png" alt="HouseKeeping Logo">
+            <span>HouseKeeping</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="dd.html">Our Services</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="Coupons.html">Coupons</a></li>
+                <li><a href="submit.html">Contact Us</a></li>
+                <li>
+                    <a href="cart.html" class="cart-icon">
+                        🛒 <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Booking Page Section -->
+    <div class="container" id="bookingPage">
+        <h2>Select Date & Time</h2>
+        <input type="date" id="date">
+        <input type="time" id="time">
+        <h2>Select a Maid</h2>
+        <div id="maidList"></div>
+    </div>
+
+    <!-- QR Code Page Section -->
+    <div class="container" id="qrCodePage" style="display:none;">
+        <h2>Scan QR Code To Pay</h2>
+        <div id="qrCode">
+            <img id="qrImg" src="" alt="QR Code" width="220" height="220">
+        </div>
+        <p style="color:black;margin-top:8px">
+            <span id="maidInfo"></span>
+        </p>
+        <button class="btn" id="doneBtn">Done</button>
+    </div>
+
+    <!-- Payment Page Section -->
+    <div class="container" id="paymentPage" style="display:none;">
+        <h2>Complete Your Payment</h2>
+        <p><strong>Maid Name:</strong> <span id="payMaidName"></span></p>
+        <p><strong>Service Booked:</strong> General Cleaning</p>
+        <p><strong>Amount:</strong> ₹800 per hour</p>
+
+        <h3>Payment Method</h3>
+        <select id="paymentMethod" onchange="showPaymentDetails()">
+            <option value="paytm">Paytm</option>
+            <option value="googlepay">Google Pay</option>
+            <option value="creditcard">Credit/Debit Card</option>
+        </select>
+        <div id="paymentDetails"></div>
+        <input type="text" id="transactionID" placeholder="Enter Transaction ID">
+        <button class="btn" id="confirmPaymentBtn">Confirm Payment</button>
+    </div>
+
+    <!-- Thank You Page (can replace with a redirect if you want to use separate files) -->
+    <div class="container" id="thankyouPage" style="display:none;">
+        <h2 style="color:black;">Thank You!</h2>
+        <p style="color:black;">Your booking and payment were successful.</p>
+    </div>
+
+    <script>
+        // Sample maid data
+        const maids = [
+            {name: 'Priya', phone: '9876543210', location: 'Hyderabad', rating: '⭐⭐⭐⭐', image: 'priya.jpg'},
+            {name: 'Anjali', phone: '9876543211', location: 'Bangalore', rating: '⭐⭐⭐⭐⭐', image: 'anjali.jpg'},
+            {name: 'Rahul', phone: '9876543212', location: 'Chennai', rating: '⭐⭐⭐', image: 'rahul.jpg'},
+            {name: 'Sneha', phone: '9876543213', location: 'Mumbai', rating: '⭐⭐⭐⭐', image: 'sneha.jpg'},
+            {name: 'Vikram', phone: '9876543214', location: 'Delhi', rating: '⭐⭐⭐⭐⭐', image: 'vikram.jpg'}
+        ];
+
+        // Show all maids on booking page
+        function displayMaids() {
+            const maidList = document.getElementById("maidList");
+            maidList.innerHTML = "";
+            maids.forEach(maid => {
+                maidList.innerHTML += `
+                    <div class="maid-card">
+                        <img src="${maid.image}" alt="${maid.name}">
+                        <div class="maid-details">
+                            <p><strong>Name:</strong> ${maid.name}</p>
+                            <p><strong>Phone:</strong> ${maid.phone}</p>
+                            <p><strong>Location:</strong> ${maid.location}</p>
+                            <p><strong>Rating:</strong> ${maid.rating}</p>
+                        </div>
+                        <button class="btn add-btn" onclick="bookMaid('${maid.name}')">Add</button>
+                    </div>
+                `;
+            });
+        }
+        displayMaids();
+
+        // Step 1: User selects maid, date, and time
+        function bookMaid(name) {
+            let date = document.getElementById("date").value;
+            let time = document.getElementById("time").value;
+            if(!date || !time) {
+                alert("Please select date and time!");
+                return;
+            }
+            // Store details (can use localStorage, but here use JS variables)
+            window.bookingDetails = { maidName: name, bookingDate: date, bookingTime: time };
+            showPage('qrCodePage');
+            setupQRCode();
+        }
+
+        // Step 2: Setup QR code page
+        function setupQRCode() {
+            let {maidName, bookingDate, bookingTime} = window.bookingDetails || {};
+            let qrContent = encodeURIComponent(`Pay ₹800/hr to book ${maidName} on ${bookingDate} at ${bookingTime}`);
+            document.getElementById('qrImg').src =
+                `https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=${qrContent}`;
+            document.getElementById('maidInfo').innerText =
+                `Booking: ${maidName} (${bookingDate}, ${bookingTime})`;
+        }
+
+        // Step 3: Done button shows payment form
+        document.getElementById('doneBtn').onclick = function() {
+            showPage('paymentPage');
+            document.getElementById('payMaidName').innerText =
+                window.bookingDetails ? window.bookingDetails.maidName : '';
+        };
+
+        // Step 4: Confirm Payment button
+        document.getElementById('confirmPaymentBtn').onclick = function() {
+            let txnId = document.getElementById("transactionID").value.trim();
+            if(!txnId) {
+                alert("Please enter a transaction ID!");
+                return;
+            }
+            alert('Payment Successful! Booking Confirmed.');
+            showPage('thankyouPage');
+        };
+
+        // Page switcher function
+        function showPage(pageId) {
+            ['bookingPage','qrCodePage','paymentPage','thankyouPage'].forEach(id=>{
+                document.getElementById(id).style.display = (id===pageId) ? '' : 'none';
+            });
+        }
+
+        // Payment Details display (if needed)
+        function showPaymentDetails() {
+            let method = document.getElementById('paymentMethod').value;
+            let pd = document.getElementById('paymentDetails');
+            if (method === 'paytm') {
+                pd.innerHTML = '<p style="color:black;">Paytm number: 9876543210 </p>';
+            } else if (method === 'googlepay') {
+                pd.innerHTML = '<p style="color:black;">Google Pay: 9876543210</p>';
+            } else {
+                pd.innerHTML = '';
+            }
+        }
+    </script>
+</body>
+</html>

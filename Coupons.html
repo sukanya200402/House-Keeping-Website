@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coupon Form</title>
+    <style>
+        /* General Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url('discount.jpg'); /* Background image */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+* General Reset & Base Styles */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background-color: #f1f1f1; color: #333; min-height: 100vh; position: relative; }
+
+        /* Header Navigation */
+        header { display: flex; justify-content: space-between; align-items: center; padding: 10px 20px; background-color: black; }
+        .logo { display: flex; align-items: center; }
+        .logo img { height: 40px; margin-right: 10px; }
+        .logo span { color: white; font-size: 20px; }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { color: white; text-decoration: none; font-size: 18px; }
+        nav ul li a:hover { text-decoration: underline; }  
+/* Main Content Wrapper */
+        .content-wrapper {
+            margin-top: 0px;
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            height: 100%;
+            padding-left: 130px;
+        }         
+        /* Form Styles */
+        form {
+            width: 500px;
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 60px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            font-size: 24px;
+            color: #333;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        input,
+        select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 12px;
+            font-size: 14px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            background-color: #007BFF;
+            color: white;
+            padding: 12px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+            font-size: 16px;
+            width: 100%;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+
+        #message {
+            margin-top: 20px;
+            font-size: 16px;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        /* Additional Description */
+        .description {
+            margin-top: 20px;
+            font-size: 16px;
+            color: #fff;
+            max-width: 500px;
+            line-height: 1.6;
+        }
+
+                /* Footer */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            padding: 10px 0;
+            width: 100%;
+            text-align: center;
+            margin-top: 40px;
+        }
+        .cart-icon {
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+            position: relative;
+        }
+        .cart-count {
+            position: absolute;
+            top: -5px;
+            right: -10px;
+            background: red;
+            color: white;
+            font-size: 14px;
+            padding: 2px 6px;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="logo">
+            <img src="logo.png" alt="HouseKeeping Logo">
+            <span>HouseKeeping</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="dd.html">Our Services</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+               
+                <li><a href="Coupons.html">Coupons</a></li>
+                <li><a href="submit.html">Contact Us</a></li>
+                <li>
+                    <a href="cart.html" class="cart-icon">
+                        🛒 <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header> <!-- Corrected the extra closing header tag here -->
+
+    <!-- Main Content Wrapper -->
+    <div class="content-wrapper">
+        <!-- Coupon Form -->
+        <form id="couponForm">
+            <h2>Apply Your Coupon</h2>
+            <label for="customerName">Customer Name:</label>
+            <input type="text" id="customerName" name="customerName" placeholder="Enter your name" required>
+
+            <label for="firstTime">Is this your first booking?</label>
+            <select id="firstTime" name="firstTime">
+                <option value="yes">Yes</option>
+                <option value="no">No</option>
+            </select>
+
+            <label for="monthlyBookings">Number of monthly bookings:</label>
+            <input type="number" id="monthlyBookings" name="monthlyBookings" min="0" value="0" placeholder="Enter number of bookings">
+
+            <button type="button" onclick="applyCoupon()">Apply Coupon</button>
+
+            <!-- Message Section -->
+            <div id="message"></div>
+        </form>
+
+        <!-- Additional Description -->
+        <div class="description">
+            
+        </div>
+    </div>
+
+    <!-- JavaScript Logic -->
+    <script>
+        function applyCoupon() {
+            const customerName = document.getElementById('customerName').value;
+            const firstTime = document.getElementById('firstTime').value;
+            const monthlyBookings = parseInt(document.getElementById('monthlyBookings').value);
+            let discount = 0;
+            let message = "";
+
+            if (firstTime === 'yes') {
+                discount = 50;
+                message = `🎉 Congratulations, ${customerName}! You get a 50% discount on your first booking!`;
+            } else if (monthlyBookings >= 3) {
+                discount = 25;
+                message = `🎉 Awesome, ${customerName}! You get a 25% discount for 3+ monthly bookings!`;
+            } else {
+                message = `😞 Sorry, ${customerName}, no discount available at this time.`;
+            }
+
+            document.getElementById('message').textContent = message;
+        }
+    </script>
+
+        <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 HouseKeeping. All rights reserved.</p>
+    </footer>
+    <script>
+          let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    const cartCount = document.querySelector(".cart-count");
+    function updateCartCount() {
+        cartCount.textContent = cart.length;
+    }
+    updateCartCount();
+
+    document.querySelectorAll(".book-btn").forEach(button => {
+        button.addEventListener("click", function () {
+            let item = this.parentElement;
+            let service = {
+                name: item.getAttribute("data-name"),
+                price: item.getAttribute("data-price"),
+                qty: 1
+            };
+            cart.push(service);
+            localStorage.setItem("cart", JSON.stringify(cart));
+            updateCartCount();
+            alert("Service added to cart!");
+        });
+    });
+    </script>
+    
+</body>
+
+</html>

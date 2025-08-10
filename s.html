@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Housekeeping Services</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+          header {
+            background-color: rgba(50, 50, 50, 0.8);
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+        }
+
+        .logo {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .logo img {
+            width: 50px;
+            height: auto;
+        }
+
+        .logo span {
+            font-size: 0.9em;
+            margin-top: 5px;
+            color: #00bfff;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav li {
+            margin-left: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #e0e0e0;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        nav a:hover {
+            background-color: #00bfff;
+            color: #222;
+        }
+
+        .container {
+            width: 90%; /* Adjusted to accommodate three items per row */
+            margin: 2rem auto;
+            display: flex; /* Enable flexbox */
+            flex-wrap: wrap; /* Allow items to wrap to new lines */
+            justify-content: space-around; /* Distribute items evenly */
+        }
+        .service-card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            margin-bottom: 2rem;
+            background: #fff;
+            width: 30%; /* Set width for three items per row */
+            box-sizing: border-box; /* Include padding and border in width */
+        }
+        .service-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+        .service-card h3 {
+            margin: 0;
+            padding: 1rem;
+            background: #f5f5f5;
+            text-align: center;
+            color: #007BFF;
+        }
+        .service-card p {
+            padding: 0 1rem;
+            line-height: 1.6;
+        }
+        .service-card .price {
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-align: center;
+            padding: 1rem;
+            color: #28a745;
+        }
+        .features {
+            background: #e9ecef;
+            padding: 1rem;
+            margin: 1rem;
+            border-radius: 4px;
+        }
+        .features h4 {
+            margin-bottom: 1rem;
+        }
+        .features ul {
+            list-style: disc inside;
+            margin: 0;
+            padding-left: 1rem;
+        }
+        footer {
+            text-align: center;
+            padding: 1rem 0;
+            background-color: #007BFF;
+            color: white;
+            margin-top: 2rem;
+        }
+        .cart-icon {
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+            position: relative;
+        }
+        .cart-count {
+            position: absolute;
+            top: -5px;
+            right: -10px;
+            background: red;
+            color: white;
+            font-size: 14px;
+            padding: 2px 6px;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+<header>
+        <div class="logo">
+            <img src="logo.png" alt="HouseKeeping Logo">
+            <span>HouseKeeping</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="dd.html">Our Services</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                
+                <li><a href="Coupons.html">Coupons</a></li>
+                <li><a href="submit.html">Contact Us</a></li>
+                <li>
+                    <a href="cart.html" class="cart-icon">
+                        🛒 <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header> <!-- Corrected the extra closing header tag here -->
+ 
+        <h1>Maid & Housekeeping Services</h1>
+        <p>Your trusted partner for a clean and organized home!</p>
+    <!-- Removed the extra closing header tag here. -->
+
+    <div class="container">
+        <div class="service-card">
+            <img src="general cleaning.jpg" alt="General Cleaning">
+            <h3>General Cleaning</h3>
+            <p>Comprehensive cleaning services for your home, including dusting, vacuuming, and mopping.</p>
+            <div class="price">Starting at ₹1,600 /hour</div>
+        </div>
+
+        <div class="service-card">
+            <img src="laundry.jpg" alt="laundry">
+            <h3>Laundry Services</h3>
+            <p>Efficient laundry and ironing services to keep your clothes fresh and neat.</p>
+            <div class="price">Starting at ₹1,200/hour</div>
+        </div>
+        <div class="service-card">
+            <img src="bathroom cleaning.jpg" alt="bathroom cleaning">
+            <h3>Bathroom Cleaning</h3>
+            <p>We take special care to sanitize and clean your bathrooms, ensuring hygiene and comfort.</p>
+            <div class="price">Starting at ₹1,800/hour</div>
+        </div>
+        <div class="service-card">
+            <img src="kitchen cleaning.jpg" alt="Kitchen Cleaning">
+            <h3>kitchen Cleaning</h3>
+            <p>Our team will clean all surfaces, appliances, and sinks in your kitchen, leaving it spotless.</p>
+            <div class="price">Starting at ₹1,500/hour</div>
+        </div>
+        <div class="service-card">
+            <img src="baby sitting .jpg" alt="baby sitting">
+            <h3>Babysitting Services</h3>
+            <p>Reliable childcare services tailored to your needs, ensuring your child's safety and comfort.</p>
+            <div class="price">Starting at ₹2,000/hour</div>
+        </div>
+        <div class="service-card">
+            <img src="pet care.jpg" alt="petcare">
+            <h3>Pet Care</h3>
+            <p>We offer pet care services, including feeding, walking, and playing with your pets to ensure they stay happy and healthy.</p>
+            <div class="price">Starting at ₹1,600/hour</div>
+        </div>
+        <div class="service-card">
+            <img src="cooking services.jpg" alt="cooking services">
+            <h3>Cooking Services</h3>
+            <p>We provide meal preparation and cooking services for your family, tailored to your dietary preferences and requirements.</p>
+            <div class="price">Starting at ₹2,500/hour</div>
+        </div>
+    </div>
+
+    <div class="features">
+        <h4>Why Choose Us?</h4>
+        <ul>
+            <li>Trusted and experienced professionals</li>
+            <li>Flexible scheduling options</li>
+            <li>Affordable and transparent pricing</li>
+            <li>Customized services to meet your needs</li>
+            <li>Eco-friendly cleaning products</li>
+        </ul>
+    </div>
+
+    <footer>
+        <p>2025 Maid & Housekeeping Services. All Rights Reserved.</p>
+    </footer>
+    <script>
+        let cart = JSON.parse(localStorage.getItem("cart")) || [];
+        const cartCount = document.querySelector(".cart-count");
+        function updateCartCount() {
+            cartCount.textContent = cart.length;
+        }
+        updateCartCount();
+
+        document.querySelectorAll(".book-btn").forEach(button => {
+            button.addEventListener("click", function () {
+                let item = this.parentElement;
+                let service = {
+                    name: item.getAttribute("data-name"),
+                    price: item.getAttribute("data-price"),
+                    qty: 1
+                };
+                cart.push(service);
+                localStorage.setItem("cart", JSON.stringify(cart));
+                updateCartCount();
+                alert("Service added to cart!");
+            });
+        });
+    </script>
+</body>
+</html>

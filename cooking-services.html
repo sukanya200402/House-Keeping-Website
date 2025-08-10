@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cooking Services</title>
+    <style>
+       body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e6f7ff;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #ffffff;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background-color: #f1f1f1; color: #333; }
+
+        header { display: flex; justify-content: space-between; align-items: center; padding: 10px 20px; background-color: black; }
+        .logo { display: flex; align-items: center; }
+        .logo img { height: 40px; margin-right: 10px; }
+        .logo span { color: white; font-size: 20px; }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { color: white; text-decoration: none; font-size: 18px; }
+        nav ul li a:hover { text-decoration: underline; }
+
+
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .image-container {
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+            background-color: #fff;
+            padding-bottom: 10px;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.3s ease;
+            border-radius: 8px;
+        }
+
+        .image-container:hover img {
+            transform: scale(1.05);
+        }
+
+        .image-description {
+            padding: 10px;
+            background-color: #fff;
+            color: #333;
+            font-size: 16px;
+        }
+
+        .price {
+            color: #ffcc00;
+            font-weight: bold;
+        }
+
+        .book-btn {
+            display: inline-block;
+            padding: 8px 12px;
+            background-color: #007bff;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .book-btn:hover {
+            background-color: #0056b3;
+        }
+  footer {
+            margin-top: 20px;
+            padding: 15px 0;
+            background-color: #333;
+            color: white;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        /* Additional Footer */
+        .footer-extra {
+            background-color: #222;
+            color: white;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            text-align: left;
+        }
+
+        .footer-extra h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            border-bottom: 2px solid #4CAF50;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .footer-extra p,
+        .footer-extra a {
+            font-size: 14px;
+            color: #ccc;
+            line-height: 1.6;
+            text-decoration: none;
+        }
+
+        .footer-extra a:hover {
+            text-decoration: underline;
+        }
+        .cart-icon {
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+            position: relative;
+        }
+        .cart-count {
+            position: absolute;
+            top: -5px;
+            right: -10px;
+            background: red;
+            color: white;
+            font-size: 14px;
+            padding: 2px 6px;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+
+<body>
+<header>
+        <div class="logo">
+            <img src="logo.png" alt="HouseKeeping Logo">
+            <span>HouseKeeping</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="dd.html">Our Services</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+
+                <li><a href="Coupons.html">Coupons</a></li>
+                <li><a href="submit.html">Contact Us</a></li>
+                <li>
+                    <a href="cart.html" class="cart-icon">
+                        🛒 <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header> 
+    <div class="container">
+        <h1>Cooking Services</h1>
+        <p>Explore our wide range of cooking services with delicious dishes prepared to perfection.</p>
+
+        <div class="image-grid">
+            <div class="image-container" data-name="balanced and nutritious meals for a healthy lifestyle" data-price="2000">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSJtHaKrsNfbHLA6ezWQxv27jIqxMaHih2ZQ&s" alt="Healthy Meal Preparation">
+                <div class="image-description">We provide balanced and nutritious meals for a healthy lifestyle.</div>
+                <div class="price">₹2000 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="meals to meet your dietary needs and preferences" data-price="2000">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTk-vYxITPeR7dAtgTLjFSTPJR2syzjfiqKYhNV0X0rRyS5WbgMVEr4ITqXEdFPWAGA2gc&usqp=CAU" alt="Customized Diet Plans">
+                <div class="image-description">Our chefs tailor meals to meet your dietary needs and preferences.</div>
+                <div class="price">₹2000 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Experience traditional flavors with our authentic Indian dishes" data-price="2000">
+                <img src="https://t4.ftcdn.net/jpg/02/67/33/49/360_F_267334945_Wh5hvfnej5Th6U0VxiST66srSXoV0p6N.jpg" alt="Authentic Indian Cuisine">
+                <div class="image-description">Experience traditional flavors with our authentic Indian dishes.</div>
+                <div class="price">₹2000 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Delicious and perfectly cooked pasta with rich Italian flavors" data-price="2000">
+                <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/newscms/2019_41/3044956/191009-cooking-vegetables-al-1422.jpg" alt="Italian Pasta">
+                <div class="image-description">Delicious and perfectly cooked pasta with rich Italian flavors.</div>
+                <div class="price">₹2000 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="delightful breakfast" data-price="2000">
+                <img src="https://media.istockphoto.com/id/887636042/photo/the-start-of-something-delicious.jpg?s=612x612&w=0&k=20&c=2T_BCJQhhkfohcbcDZ14OV8rPStICJ9Q1_YjGUW2wCo=" alt="Continental Breakfast">
+                <div class="image-description">A delightful breakfast spread to start your day right.</div>
+                <div class="price">₹2000 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="homemade baked goods and desserts" data-price="2000">
+                <img src="https://img.freepik.com/free-photo/top-view-cropped-hands-senior-cook-unrecognizable-cutting-carrot-cooking-vegetable-stew_1098-20510.jpg" alt="Baking Services">
+                <div class="image-description">Enjoy fresh, homemade baked goods and desserts.</div>
+                <div class="price">₹2000 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="delicious meals for all types of events" data-price="2000">
+                <img src="https://media.istockphoto.com/id/603906484/photo/vegetable-salad.jpg?s=612x612&w=0&k=20&c=f7BnJRCqLKaj_DEQB1SB71_eRT8y1XRP52dDyYRSxuE=" alt="Party Catering">
+                <div class="image-description">We cater delicious meals for all types of events.</div>
+                <div class="price">₹2000 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Healthy, plant-based meals for vegetarian and vegan preferences" data-price="2000">
+                <img src="https://static.toiimg.com/photo/63365346.cms" alt="Vegetarian and Vegan Options">
+                <div class="image-description">Healthy, plant-based meals for vegetarian and vegan preferences.</div>
+                <div class="price">₹2000 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Fresh seafood dishes" data-price="2000">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsolMxNvK41SFSjLwkZdMYh3y40h0LHfWAHQ&s" alt="Seafood Specialties">
+                <div class="image-description">Fresh seafood dishes prepared with expert precision.</div>
+                <div class="price">₹2000 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="variety of sweet and delectable treats" data-price="2000">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnDjGu15s7jdVnnOvYhBKc_2vLefL0jUTavAFAIFwyNdKCmzil61dnqTyYu2rnFKC1huA&usqp=CAU" alt="Desserts and Sweets">
+                <div class="image-description">Indulge in our variety of sweet and delectable treats.</div>
+                <div class="price">₹2000 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+        </div>
+
+        <a href="dd.html" class="back-btn" style="display: block; width: 150px; margin: 20px auto; padding: 10px 15px; text-align: center; background-color: #0c2461; color: white; text-decoration: none; border-radius: 5px;">← Back to Home</a>
+    </div>
+ <footer>
+        <p>&copy; 2025 HouseKeeping. All rights reserved.</p>
+    </footer>
+
+    <!-- Additional Footer Section -->
+    <div class="footer-extra">
+        <div>
+            <h3>Support</h3>
+            <p>Email: <a href="mailto:support@cksk.com">support@cksk.com</a></p>
+        </div>
+
+        <div>
+            <h3>Main Office</h3>
+            <p>Vignan's Nirula institute of Technolopgy and science for Women
+<br>
+Pedapalakaluru,Guntur.</p>
+        </div>
+
+        <div>
+            <h3>Apps</h3>
+            <p><a href="#">iPhone App</a> | <a href="#">Android App</a></p>
+        </div>
+
+        <div>
+            <h3>Helpful Links</h3>
+            <p><a href="dd.html">Services</a></p>
+            <p><a href="aboutus.html">How it Works</a></p>
+            <p><a href="aboutus.html">About</a></p>
+            <p><a href="submit.html">Contact</a></p>
+            <p><a href="#">Join Us</a></p>
+            <p><a href="#login">Login</a></p>
+        </div>
+    </div>
+    <script>
+     let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+function updateCartCount() {
+  document.querySelector(".cart-count").innerText = cart.length;
+}
+
+updateCartCount();
+
+document.querySelectorAll(".book-btn").forEach(button => {
+  button.addEventListener("click", function (e) {
+    e.preventDefault();
+    let container = this.closest(".image-container");
+    let serviceName = container.getAttribute("data-name");
+    let price = parseInt(container.getAttribute("data-price"));
+
+    let service = {
+      name: serviceName,
+      price: price,
+      qty: 1
+    };
+
+    cart.push(service);
+    localStorage.setItem("cart", JSON.stringify(cart));
+    updateCartCount();
+    alert(`${serviceName} added to cart!`);
+  });
+});
+    </script>
+
+</body>
+
+</html>

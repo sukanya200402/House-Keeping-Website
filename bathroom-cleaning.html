@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bathroom Cleaning Services</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header { display: flex; justify-content: space-between; align-items: center; padding: 10px 20px; background-color: black; }
+        .logo { display: flex; align-items: center; }
+        .logo img { height: 40px; margin-right: 10px; }
+        .logo span { color: white; font-size: 20px; }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { color: white; text-decoration: none; font-size: 18px; }
+        nav ul li a:hover { text-decoration: underline; }
+
+
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .image-container {
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+            text-align: center;
+            padding-bottom: 20px;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+
+        .image-container:hover img {
+            transform: scale(1.05);
+        }
+
+        .description {
+            font-size: 14px;
+            color: #555;
+            margin-top: 5px;
+            padding: 0 10px;
+        }
+
+        .book-btn {
+            display: block;
+            width: 120px;
+            margin: 10px auto;
+            padding: 8px;
+            background-color: #0c2461;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            text-align: center;
+        }
+
+        .book-btn:hover {
+            background-color: #333;
+        }
+
+        .back-btn {
+            display: block;
+            width: 150px;
+            margin: 20px auto;
+            padding: 10px 15px;
+            text-align: center;
+            background-color: #0c2461;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .back-btn:hover {
+            background-color: #333;
+        }
+
+        .price {
+            color: #ffcc00;
+            font-weight: bold;
+        }
+  footer {
+            margin-top: 20px;
+            padding: 15px 0;
+            background-color: #333;
+            color: white;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        /* Additional Footer */
+        .footer-extra {
+            background-color: #222;
+            color: white;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            text-align: left;
+        }
+
+        .footer-extra h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            border-bottom: 2px solid #4CAF50;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .footer-extra p,
+        .footer-extra a {
+            font-size: 14px;
+            color: #ccc;
+            line-height: 1.6;
+            text-decoration: none;
+        }
+
+        .footer-extra a:hover {
+            text-decoration: underline;
+        }
+        .cart-icon {
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+            position: relative;
+        }
+        .cart-count {
+            position: absolute;
+            top: -5px;
+            right: -10px;
+            background: red;
+            color: white;
+            font-size: 14px;
+            padding: 2px 6px;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+
+<body>
+<header>
+        <div class="logo">
+            <img src="logo.png" alt="HouseKeeping Logo">
+            <span>HouseKeeping</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="dd.html">Our Services</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+
+                <li><a href="Coupons.html">Coupons</a></li>
+                <li><a href="submit.html">Contact Us</a></li>
+                <li>
+                    <a href="cart.html" class="cart-icon">
+                        🛒 <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header> 
+
+    <div class="container">
+        <h1>Bathroom Cleaning Services</h1>
+        <p>Explore our professional bathroom cleaning services for a spotless and hygienic bathroom.</p>
+        
+        <div class="image-grid">
+            <div class="image-container" data-name="Complete deep cleaning" data-price="800">
+                <img src="https://ecomamagreenclean.com/wp-content/uploads/2022/06/How-do-professionals-clean-the-bathroom.jpg" alt="Deep Cleaning">
+                <p class="description">Complete deep cleaning for a germ-free bathroom.</p>
+                <div class="price">₹800 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Remove stubborn stains" data-price="800">
+                <img src="https://bmservice.in/wp-content/uploads/2022/08/bathroom_cleaning.jpg" alt="Tile & Grout Cleaning">
+                <p class="description">Remove stubborn stains from tiles and grout.</p>
+                <div class="price">₹800 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="clean mirrors and glass surfaces" data-price="800">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhj2r_cWIuJF96j2zoFysJ48hPgz66qI7xoA&s" alt="Mirror Cleaning">
+                <p class="description">Sparkling clean mirrors and glass surfaces.</p>
+                <div class="price">₹800 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="toilet cleaning" data-price="800">
+                <img src="https://media.istockphoto.com/id/1207800619/photo/young-woman-doing-household-chores-cleaning-bathroom-tub.jpg?s=612x612&w=0&k=20&c=CfYI1U4Zs1c0lPgi-0AQJxiBErucyV4_66LtL-JF7xs=" alt="Toilet Cleaning">
+                <p class="description">Thorough toilet cleaning for hygiene and freshness.</p>
+                <div class="price">₹800 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Keep your sink spotless and free from stains" data-price="800">
+                <img src="https://saideepcleaning.com/images/Toilet.jpg" alt="Sink Cleaning">
+                <p class="description">Keep your sink spotless and free from stains.</p>
+                <div class="price">₹800 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Deep clean showers" data-price="800">
+                <img src="https://elitewinds.com/wp-content/uploads/2023/07/20230708182850_fpdl.in_young-woman-cleaning-window-bathroom_259150-63749_medium.jpg" alt="Shower Cleaning">
+                <p class="description">Deep clean showers for a fresh and clean experience.</p>
+                <div class="price">₹800 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Dust-free and organized bathroom cabinets" data-price="800">
+                <img src="https://www.guelphhousecleaningservices.com/uploads/1/3/7/0/137058749/guelph-house-cleaning-services-1_orig.jpg" alt="Cabinet Cleaning">
+                <p class="description">Dust-free and organized bathroom cabinets.</p>
+                <div class="price">₹800 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Clean exhaust fans" data-price="800">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-wyz14bBDM-8M-fZPnx6t5lVCJ-nTljDNt8B1hBKs0f6R735e7Em2pYKKUlyhcg3Yptg&usqp=CAU" alt="Exhaust Fan Cleaning">
+                <p class="description">Clean exhaust fans for better ventilation.</p>
+                <div class="price">₹800 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="smooth water flow" data-price="800">
+                <img src="https://media.istockphoto.com/id/1447181614/photo/hotel-bathroom-cleaning-service.jpg?s=612x612&w=0&k=20&c=vuZAle0uYj6XDB44m_oE3pp-C9xV-U7GuR8Jw_nWciE=" alt="Drain Unclogging">
+                <p class="description">Ensure smooth water flow with drain cleaning.</p>
+                <div class="price">₹800 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Full Cleaning" data-price="800">
+                <img src="https://i0.wp.com/homeexperts.in/wp-content/uploads/2022/12/bathroom-cleaning-services.jpeg?fit=1000%2C714&ssl=1" alt="Complete Bathroom Cleaning">
+                <p class="description">Full cleaning package for a pristine bathroom.</p>
+                <div class="price">₹800 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+        </div>
+
+        <a href="dd.html" class="back-btn">← Back to Home</a>
+ <footer>
+        <p>&copy; 2025 HouseKeeping. All rights reserved.</p>
+    </footer>
+
+    <!-- Additional Footer Section -->
+    <div class="footer-extra">
+        <div>
+            <h3>Support</h3>
+            <p>Email: <a href="mailto:support@cksk.com">support@cksk.com</a></p>
+        </div>
+
+        <div>
+            <h3>Main Office</h3>
+            <p>Vignan's Nirula institute of Technolopgy and science for Women
+<br>
+Pedapalakaluru,Guntur.</p>
+        </div>
+
+        <div>
+            <h3>Apps</h3>
+            <p><a href="#">iPhone App</a> | <a href="#">Android App</a></p>
+        </div>
+
+        <div>
+            <h3>Helpful Links</h3>
+            <p><a href="dd.html">Services</a></p>
+            <p><a href="aboutus.html">How it Works</a></p>
+            <p><a href="aboutus.html">About</a></p>
+            <p><a href="submit.html">Contact</a></p>
+            <p><a href="#">Join Us</a></p>
+            <p><a href="#login">Login</a></p>
+        </div>
+    </div>
+
+    </div>
+
+    <script>
+       let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+function updateCartCount() {
+  document.querySelector(".cart-count").innerText = cart.length;
+}
+
+updateCartCount();
+
+document.querySelectorAll(".book-btn").forEach(button => {
+  button.addEventListener("click", function (e) {
+    e.preventDefault();
+    let container = this.closest(".image-container");
+    let serviceName = container.getAttribute("data-name");
+    let price = parseInt(container.getAttribute("data-price"));
+
+    let service = {
+      name: serviceName,
+      price: price,
+      qty: 1
+    };
+
+    cart.push(service);
+    localStorage.setItem("cart", JSON.stringify(cart));
+    updateCartCount();
+    alert(`${serviceName} added to cart!`);
+  });
+});
+    </script>
+</body>
+</html>

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium House Cleaning Services</title>
+    <style>
+        /* General Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            position: relative;
+            font-family: 'Times New Roman', serif;
+            background: linear-gradient(to bottom, #e0f7fa, #81d4fa);
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Header Navigation */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+            background-color: black;
+        }
+
+        .cart-icon {
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+            margin-left: 20px;
+            position: relative;
+        }
+
+        .cart-icon::after {
+            content: '🛒';
+            font-size: 24px;
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -5px;
+            right: -10px;
+            background-color: red;
+            color: white;
+            border-radius: 50%;
+            padding: 5px 10px;
+            font-size: 12px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            height: 40px;
+            margin-right: 10px;
+        }
+
+        .logo span {
+            color: white;
+            font-size: 20px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 30px;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        h1 {
+            color: #007bb5;
+            font-size: 2.8em;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        p {
+            font-size: 1.2em;
+            line-height: 1.6;
+            color: #555;
+        }
+
+        video {
+            width: 100%;
+            border-radius: 12px;
+            margin-top: 20px;
+        }
+
+        .services, .about, .contact {
+            margin-top: 30px;
+            text-align: left;
+            padding: 20px;
+            border-radius: 8px;
+            background: #f7f9fc;
+        }
+
+        .services ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .services li {
+            background: #e3f2fd;
+            margin: 10px 0;
+            padding: 15px;
+            border-radius: 6px;
+            font-size: 1.1em;
+            font-weight: bold;
+            color: #007bb5;
+        }
+
+        .contact p {
+            font-size: 1.1em;
+            font-weight: bold;
+            color: #007bb5;
+        }
+
+        .next-button {
+            display: block;
+            width: 150px;
+            margin: 30px auto 10px;
+            padding: 10px 20px;
+            font-size: 1.2em;
+            text-align: center;
+            color: white;
+            background: #007bb5;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .next-button:hover {
+            background: #005f8a;
+        }
+
+        /* Additional Footer */
+        .footer-extra {
+            background-color: #222;
+            color: white;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            text-align: left;
+        }
+
+        .footer-extra h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            border-bottom: 2px solid #4CAF50;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .footer-extra p,
+        .footer-extra a {
+            font-size: 14px;
+            color: #ccc;
+            line-height: 1.6;
+            text-decoration: none;
+        }
+
+        .footer-extra a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 40px;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="logo.png" alt="HouseKeeping Logo">
+            <span>HouseKeeping</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="dd.html">Our Services</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="Coupons.html">Coupons</a></li>
+                <li><a href="submit.html">Contact Us</a></li>
+                <li>
+                    <a href="cart.html" class="cart-icon">
+                        🛒 <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>Welcome to Our House Keeping Services</h1>
+        <p>Experience top-quality home care with our professional and affordable cleaning services. Your comfort and satisfaction are our priority.</p>
+
+        <video controls>
+            <source src="works.mp4">
+            Your browser does not support the video tag.
+        </video>
+
+        <div class="services">
+            <h2>Our Services</h2>
+            <ul>
+                <li>✨ General Cleaning – Thorough dusting, vacuuming, and surface sanitization.</li>
+                <li>🛁 Bathroom Cleaning – Scrubbing tiles, sinks, toilets, and shower areas.</li>
+                <li>🍽 Kitchen Cleaning – Deep cleaning of appliances, countertops, and utensils.</li>
+                <li>🧺 Laundry Services – Washing, drying, and folding clothes.</li>
+                <li>🐾 Pet Care – Responsible pet sitting, feeding, and grooming.</li>
+                <li>👶 Babysitting – Safe, nurturing, and reliable childcare.</li>
+                <li>👨‍🍳 Cooking Services – Healthy and delicious meal preparation.</li>
+            </ul>
+        </div>
+
+        <div class="about">
+            <h2>Why Choose Us?</h2>
+            <p>✔ Trained and trustworthy professionals</p>
+            <p>✔ Flexible scheduling and affordable pricing</p>
+            <p>✔ 100% satisfaction guarantee</p>
+            <p>✔ Eco-friendly and non-toxic cleaning products</p>
+        </div>
+
+        <div class="contact">
+            <h2>Get in Touch</h2>
+            <p>📞 Call Us: 1234567890</p>
+            <p>📧 Email: support@cksk.com</p>
+            <p>📍 Serving: Guntur, India</p>
+        </div>
+
+        <a href="aboutus.html" class="next-button">Next</a>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 HouseKeeping. All rights reserved.</p>
+    </footer>
+
+    <div class="footer-extra">
+        <div>
+            <h3>Support</h3>
+            <p>Email: <a href="mailto:support@cksk.com">support@cksk.com</a></p>
+        </div>
+
+        <div>
+            <h3>Main Office</h3>
+            <p>Vignan's Nirula Institute of Technology and Science for Women<br>Pedapalakaluru, Guntur.</p>
+        </div>
+
+        <div>
+            <h3>Apps</h3>
+            <p><a href="#">iPhone App</a> | <a href="#">Android App</a></p>
+        </div>
+
+        <div>
+            <h3>Helpful Links</h3>
+            <p><a href="dd.html">Services</a></p>
+            <p><a href="howitworks.html">How it Works</a></p>
+            <p><a href="aboutus.html">About</a></p>
+            <p><a href="submit.html">Contact</a></p>
+            <p><a href="#">Join Us</a></p>
+            <p><a href="#login">Login</a></p>
+        </div>
+    </div>
+
+    <script>
+        // Commented out because feedbackForm is not defined in this page
+    
+        document.getElementById('feedbackForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            alert('Your feedback has been successfully submitted!');
+            const name = document.getElementById('name').value;
+            const maidWork = document.getElementById('maidWork').value;
+            const description = document.getElementById('description').value;
+            const rating = document.querySelector('input[name="rating"]:checked').value;
+            console.log(`Name: ${name}, Maid Work: ${maidWork}, Description: ${description}, Rating: ${rating}`);
+            document.getElementById('feedbackForm').style.display = 'none';
+            document.getElementById('successMessage').style.display = 'block';
+        });
+    
+
+        function showForm(formType, action) {
+            alert(`${formType} ${action} form submitted successfully!`);
+        }
+    </script>
+</body>
+</html>

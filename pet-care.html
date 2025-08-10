@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Care Services</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e6f7ff;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background-color: #f1f1f1; color: #333; }
+
+        header { display: flex; justify-content: space-between; align-items: center; padding: 10px 20px; background-color: black; }
+        .logo { display: flex; align-items: center; }
+        .logo img { height: 40px; margin-right: 10px; }
+        .logo span { color: white; font-size: 20px; }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { color: white; text-decoration: none; font-size: 18px; }
+        nav ul li a:hover { text-decoration: underline; }
+
+
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #ffffff;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .image-container {
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+            background-color: #fff;
+            padding-bottom: 10px;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.3s ease;
+            border-radius: 8px;
+        }
+
+        .image-container:hover img {
+            transform: scale(1.05);
+        }
+
+        .image-description {
+            padding: 10px;
+            color: #333;
+            font-size: 16px;
+        }
+
+         .price {
+            color: #ffcc00;
+            font-weight: bold;
+        }
+
+        .book-btn {
+            display: inline-block;
+            padding: 8px 15px;
+            background-color: #007BFF;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        .book-btn:hover {
+            background-color: #0056b3;
+        }
+  footer {
+            margin-top: 20px;
+            padding: 15px 0;
+            background-color: #333;
+            color: white;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        /* Additional Footer */
+        .footer-extra {
+            background-color: #222;
+            color: white;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            text-align: left;
+        }
+
+        .footer-extra h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            border-bottom: 2px solid #4CAF50;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .footer-extra p,
+        .footer-extra a {
+            font-size: 14px;
+            color: #ccc;
+            line-height: 1.6;
+            text-decoration: none;
+        }
+
+        .footer-extra a:hover {
+            text-decoration: underline;
+        }
+        .cart-icon {
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+            position: relative;
+        }
+        .cart-count {
+            position: absolute;
+            top: -5px;
+            right: -10px;
+            background: red;
+            color: white;
+            font-size: 14px;
+            padding: 2px 6px;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+
+<body>
+<header>
+        <div class="logo">
+            <img src="logo.png" alt="HouseKeeping Logo">
+            <span>HouseKeeping</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="dd.html">Our Services</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+
+                <li><a href="Coupons.html">Coupons</a></li>
+                <li><a href="submit.html">Contact Us</a></li>
+                <li>
+                    <a href="cart.html" class="cart-icon">
+                        🛒 <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header> 
+
+    <div class="container">
+        <h1>Pet Care Services</h1>
+        <p>Explore our specialized pet care services designed to keep your pets happy and healthy.</p>
+        <div class="image-grid">
+            <div class="image-container" data-name="Pet Walking" data-price="1000">
+                <img src="https://images.pexels.com/photos/1174081/pexels-photo-1174081.jpeg?cs=srgb&dl=pexels-freestockpro-1174081.jpg&fm=jpg" alt="Pet Care 1">
+                <div class="image-description">Pet Walking: Daily walks to keep your pets active.</div>
+                <div class="price">₹1000 per session</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Pet Grooming" data-price="1500 ">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzf_zZzeFvsw8iqpZFgctUrofbcLW0pxlddg&s" alt="Pet Care 2">
+                <div class="image-description">Pet Grooming: Haircuts, baths, and nail trimming.</div>
+                <div class="price">₹1500 per session</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Vet Visits" data-price="2000">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8ScjO8xHu8dNEhvSpu-vUhF04ZT67AgZOtN87N91HHBEploT-qcngD2uA-KjRlnv41LU&usqp=CAU" alt="Pet Care 3">
+                <div class="image-description">Vet Visits: Regular check-ups and vaccinations.</div>
+                <div class="price">₹2000 per visit</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Pet Feeding" data-price="500 ">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLFmIMaBITpCq0AkjKQF6J4UX-h4SQlURUp8eeU0BGraRFvq0IgnmtAEEcdHd7tf3gZpA&usqp=CAU" alt="Pet Care 4">
+                <div class="image-description">Pet Feeding: Nutritious and timely feeding.</div>
+                <div class="price">₹500 per meal</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Pet Sitting" data-price="2500">
+                <img src="https://hips.hearstapps.com/hmg-prod/images/dog-at-the-vet-1557474497.jpg?crop=0.668xw:1.00xh;0,0&resize=640:*" alt="Pet Care 5">
+                <div class="image-description">Pet Sitting: Care and companionship when you're away.</div>
+                <div class="price">₹2500 per day</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Training Services" data-price="3000">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6EDGCX8pUjC8rg8TfIDywi8OhsSMF7Mpih4L-DlPSN9qXcQN88yqdrPyTmlCN5UCpAVA&usqp=CAU" alt="Pet Care 6">
+                <div class="image-description">Training Services: Behavioral and obedience training.</div>
+                <div class="price">₹3000 per session</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Emergency Care" data-price="5000">
+                <img src="https://splashanddashfranchise.com/wp-content/uploads/2017/08/booming-pet-service.jpg" alt="Pet Care 7">
+                <div class="image-description">Emergency Care: Immediate assistance for your pets.</div>
+                <div class="price">₹5000 per emergency</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Pet Transportation" data-price="1000">
+                <img src="https://static.vecteezy.com/system/resources/thumbnails/053/738/028/small/woman-gently-cradles-adorable-puppy-against-dark-background-photo.jpg" alt="Pet Care 8">
+                <div class="image-description">Pet Transportation: Safe pick-up and drop-off services.</div>
+                <div class="price">₹1000 per trip</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Medication Administration" data-price="1200">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROsAULl0zF4D0VkxOXS2UyAgdNDeKeSb0qijXxq-u8KhoGqvzn6rT2aeSgG6gxPv--FUc&usqp=CAU" alt="Pet Care 9">
+                <div class="image-description">Medication Administration: Timely and accurate dosing.</div>
+                <div class="price">₹1200 per session</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Fun Playtime" data-price="800">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQImRkUyQ3ItMd3bvtshP4esHaeGL4Y7QVq73XmmNbRVy0D-l2_Xd-QYv3WJcQeLSIUx6s&usqp=CAU" alt="Pet Care 10">
+                <div class="image-description">Fun Playtime: Engaging activities to keep pets happy.</div>
+                <div class="price">₹800 per session</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+        </div>
+       <a href="dd.html" class="back-btn" style="display: block; width: 150px; margin: 20px auto; padding: 10px 15px; text-align: center; background-color: #0c2461; color: white; text-decoration: none; border-radius: 5px;">← Back to Home</a>
+    </div>
+    </div>
+ <footer>
+        <p>&copy; 2025 HouseKeeping. All rights reserved.</p>
+    </footer>
+
+    <!-- Additional Footer Section -->
+    <div class="footer-extra">
+        <div>
+            <h3>Support</h3>
+            <p>Email: <a href="mailto:support@cksk.com">support@cksk.com</a></p>
+        </div>
+
+        <div>
+            <h3>Main Office</h3>
+            <p>Vignan's Nirula institute of Technolopgy and science for Women
+<br>
+Pedapalakaluru,Guntur.</p>
+        </div>
+
+        <div>
+            <h3>Apps</h3>
+            <p><a href="#">iPhone App</a> | <a href="#">Android App</a></p>
+        </div>
+
+        <div>
+            <h3>Helpful Links</h3>
+            <p><a href="dd.html">Services</a></p>
+            <p><a href="aboutus.html">How it Works</a></p>
+            <p><a href="aboutus.html">About</a></p>
+            <p><a href="submit.html">Contact</a></p>
+            <p><a href="#">Join Us</a></p>
+            <p><a href="#login">Login</a></p>
+        </div>
+    </div>
+    <script>
+         let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+function updateCartCount() {
+  document.querySelector(".cart-count").innerText = cart.length;
+}
+
+updateCartCount();
+
+document.querySelectorAll(".book-btn").forEach(button => {
+  button.addEventListener("click", function (e) {
+    e.preventDefault();
+    let container = this.closest(".image-container");
+    let serviceName = container.getAttribute("data-name");
+    let price = parseInt(container.getAttribute("data-price"));
+
+    let service = {
+      name: serviceName,
+      price: price,
+      qty: 1
+    };
+
+    cart.push(service);
+    localStorage.setItem("cart", JSON.stringify(cart));
+    updateCartCount();
+    alert(`${serviceName} added to cart!`);
+  });
+});
+    </script>
+</body>
+
+</html>

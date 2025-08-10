@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laundry Services</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background-color: #f1f1f1; color: #333; }
+
+        header { display: flex; justify-content: space-between; align-items: center; padding: 10px 20px; background-color: black; }
+        .logo { display: flex; align-items: center; }
+        .logo img { height: 40px; margin-right: 10px; }
+        .logo span { color: white; font-size: 20px; }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { color: white; text-decoration: none; font-size: 18px; }
+        nav ul li a:hover { text-decoration: underline; }
+
+              .logo {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .logo img {
+            width: 50px;
+            height: auto;
+        }
+
+        .logo span {
+            font-size: 0.9em;
+            margin-top: 5px;
+            color: #00bfff;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav li {
+            margin-left: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #e0e0e0;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        nav a:hover {
+            background-color: #00bfff;
+            color: #222;
+        }
+
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .image-container {
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+            text-align: center;
+            padding-bottom: 20px;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+
+        .image-container:hover img {
+            transform: scale(1.05);
+        }
+       .price {
+            color: #ffcc00;
+            font-weight: bold;
+        }
+
+        .book-btn {
+            display: block;
+            width: 120px;
+            margin: 10px auto;
+            padding: 8px;
+            background-color: #0c2461;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            text-align: center;
+        }
+
+        .book-btn:hover {
+            background-color: #333;
+        }
+
+        .back-btn {
+            display: block;
+            width: 150px;
+            margin: 20px auto;
+            padding: 10px 15px;
+            text-align: center;
+            background-color: #0c2461;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .back-btn:hover {
+            background-color: #333;
+        }
+  footer {
+            margin-top: 20px;
+            padding: 15px 0;
+            background-color: #333;
+            color: white;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        /* Additional Footer */
+        .footer-extra {
+            background-color: #222;
+            color: white;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            text-align: left;
+        }
+
+        .footer-extra h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            border-bottom: 2px solid #4CAF50;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .footer-extra p,
+        .footer-extra a {
+            font-size: 14px;
+            color: #ccc;
+            line-height: 1.6;
+            text-decoration: none;
+        }
+
+        .footer-extra a:hover {
+            text-decoration: underline;
+        }
+        .cart-icon {
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+            position: relative;
+        }
+        .cart-count {
+            position: absolute;
+            top: -5px;
+            right: -10px;
+            background: red;
+            color: white;
+            font-size: 14px;
+            padding: 2px 6px;
+            border-radius: 50%;
+        }
+
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="logo.png" alt="HouseKeeping Logo">
+            <span>HouseKeeping</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="dd.html">Our Services</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+
+                <li><a href="Coupons.html">Coupons</a></li>
+                <li><a href="submit.html">Contact Us</a></li>
+                <li>
+                    <a href="cart.html" class="cart-icon">
+                        🛒 <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header> 
+
+    <div class="container">
+        <h1>Laundry Services</h1>
+        <p>Explore our professional laundry services that take care of your clothes with precision and care.</p>
+        
+        <div class="image-grid">
+            <div class="image-container" data-name="Washing and Drying " data-price="800">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNfxxUiebd3HJvDjBuYQ14nxY1FKhPgUg2DQ&s" alt="Washing and Drying">
+                <p>Washing and Drying </p>
+                <div class="price"> ₹800 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container"data-name="Ironing and Folding" data-price="650">
+                <img src="https://soji.us/wp-content/uploads/2022/12/Professional-Laundry-Services.jpg" alt="Ironing and Folding">
+                <p>Ironing and Folding</p>
+                 <div class="price"> ₹650 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Dry Cleaning" data-price="950">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2uUwOL9k4-lIqkTP_BmXc2TY3soC1XEfM6w&s" alt="Dry Cleaning">
+                <p>Dry Cleaning</p>
+                <div class="price"> ₹950 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Pickup and Delivery" data-price="1200">
+                <img src="https://img.freepik.com/premium-photo/person-neatly-folding-freshly-laundered-shirts-ironing-board-cozy-home-setting_585784-1739.jpg" alt="Pickup and Delivery">
+                <p>Pickup and Delivery </p>
+                 <div class="price"> ₹1200 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Stain Removal" data-price="850">
+                <img src="https://img.favpng.com/12/17/23/towel-laundry-room-service-washing-png-favpng-SS4PJAGL848kHY8dS9BHyLhMX.jpg" alt="Stain Removal">
+                <p>Stain Removal </p>
+                 <div class="price"> ₹850 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Express Service" data-price="1100">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4cfoYpAXKnCn3FoT76OUov0tSvSY82ooIlA&s" alt="Express Service">
+                <p>Express Service</p>
+                <div class="price"> ₹1100 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Eco-Friendly Products" data-price="900">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbZOq7bytPNKHTbMey7gSCuQ5BERdeUjGDfBezSmNEjWF0pLoRZ4pgic9Bs8vxENYaYTw&usqp=CAU" alt="Eco-Friendly Products">
+                <p>Eco-Friendly Products </p>
+                <div class="price"> ₹900 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Fabric Softening" data-price="700">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMfQ4w4pkSnE8ilvCaEXTX3m8znOwj43Hn0Q&s" alt="Fabric Softening">
+                <p>Fabric Softening </p>
+                 <div class="price"> ₹700 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Wedding Dress Cleaning" data-price="1500">
+                <img src="https://ironout.io/cdn/shop/files/PWNFSI.jpg?v=1711785500" alt="Wedding Dress Cleaning">
+                <p>Wedding Dress Cleaning </p>
+                <div class="price"> ₹1500 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Blanket and Bedding Care " data-price="1000 ">
+                <img src="https://www.shutterstock.com/image-photo/closeup-hand-people-holding-electric-260nw-2440425487.jpg" alt="Blanket and Bedding Care">
+                <p>Blanket and Bedding Care </p>
+                  <div class="price"> ₹1000 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+        </div>
+<a href="dd.html" class="back-btn" style="display: block; width: 150px; margin: 20px auto; padding: 10px 15px; text-align: center; background-color: #0c2461; color: white; text-decoration: none; border-radius: 5px;">← Back to Home</a>
+
+            </div>
+ <footer>
+        <p>&copy; 2025 HouseKeeping. All rights reserved.</p>
+    </footer>
+
+    <!-- Additional Footer Section -->
+    <div class="footer-extra">
+        <div>
+            <h3>Support</h3>
+            <p>Email: <a href="mailto:support@cksk.com">support@cksk.com</a></p>
+        </div>
+
+        <div>
+            <h3>Main Office</h3>
+            <p>Vignan's Nirula institute of Technolopgy and science for Women
+<br>
+Pedapalakaluru,Guntur.</p>
+        </div>
+
+        <div>
+            <h3>Apps</h3>
+            <p><a href="#">iPhone App</a> | <a href="#">Android App</a></p>
+        </div>
+
+        <div>
+            <h3>Helpful Links</h3>
+            <p><a href="dd.html">Services</a></p>
+            <p><a href="aboutus.html">How it Works</a></p>
+            <p><a href="aboutus.html">About</a></p>
+            <p><a href="submit.html">Contact</a></p>
+            <p><a href="#">Join Us</a></p>
+            <p><a href="#login">Login</a></p>
+        </div>
+    </div>
+    
+    <script>
+        let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+function updateCartCount() {
+  document.querySelector(".cart-count").innerText = cart.length;
+}
+
+updateCartCount();
+
+document.querySelectorAll(".book-btn").forEach(button => {
+  button.addEventListener("click", function (e) {
+    e.preventDefault();
+    let container = this.closest(".image-container");
+    let serviceName = container.getAttribute("data-name");
+    let price = parseInt(container.getAttribute("data-price"));
+
+    let service = {
+      name: serviceName,
+      price: price,
+      qty: 1
+    };
+
+    cart.push(service);
+    localStorage.setItem("cart", JSON.stringify(cart));
+    updateCartCount();
+    alert(`${serviceName} added to cart!`);
+  });
+});
+    </script>
+</body>
+</html>

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Babysitting Services</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e6f7ff;
+        }        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background-color: #f1f1f1; color: #333; }
+
+        header { display: flex; justify-content: space-between; align-items: center; padding: 10px 20px; background-color: black; }
+        .logo { display: flex; align-items: center; }
+        .logo img { height: 40px; margin-right: 10px; }
+        .logo span { color: white; font-size: 20px; }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { color: white; text-decoration: none; font-size: 18px; }
+        nav ul li a:hover { text-decoration: underline; }
+
+
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #ffffff;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .image-container {
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+            background-color: #fff;
+            padding-bottom: 10px;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.3s ease;
+            border-radius: 8px;
+        }
+
+        .image-container:hover img {
+            transform: scale(1.05);
+        }
+
+        .image-description {
+            padding: 10px;
+            color: #333;
+            font-size: 16px;
+        }
+
+        .price {
+            color: #ffcc00;
+            font-weight: bold;
+        }
+        .book-btn {
+            display: inline-block;
+            padding: 8px 15px;
+            background-color: #007BFF;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        .book-btn:hover {
+            background-color: #0056b3;
+        }
+  footer {
+            margin-top: 20px;
+            padding: 15px 0;
+            background-color: #333;
+            color: white;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        /* Additional Footer */
+        .footer-extra {
+            background-color: #222;
+            color: white;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            text-align: left;
+        }
+
+        .footer-extra h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            border-bottom: 2px solid #4CAF50;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .footer-extra p,
+        .footer-extra a {
+            font-size: 14px;
+            color: #ccc;
+            line-height: 1.6;
+            text-decoration: none;
+        }
+
+        .footer-extra a:hover {
+            text-decoration: underline;
+        }
+        .cart-icon {
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+            position: relative;
+        }
+        .cart-count {
+            position: absolute;
+            top: -5px;
+            right: -10px;
+            background: red;
+            color: white;
+            font-size: 14px;
+            padding: 2px 6px;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+
+<body>
+<header>
+        <div class="logo">
+            <img src="logo.png" alt="HouseKeeping Logo">
+            <span>HouseKeeping</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="dd.html">Our Services</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+
+                <li><a href="Coupons.html">Coupons</a></li>
+                <li><a href="submit.html">Contact Us</a></li>
+                <li>
+                    <a href="cart.html" class="cart-icon">
+                        🛒 <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header> 
+
+    <div class="container">
+        <h1>Babysitting Services</h1>
+        <p>Explore our trustworthy babysitting services that ensure safety and fun for your little ones.</p>
+        <div class="image-grid">
+            <div class="image-container" data-name="Interactive Playtime" data-price="2000">
+                <img src="https://5.imimg.com/data5/SELLER/Default/2021/3/FZ/GL/YD/8248982/placement-services-for-babysitter-500x500.jpg" alt="Service 1">
+                <div class="image-description">Interactive Playtime: Engage kids with fun and learning activities.</div>
+                <div class="price">₹2000 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Meal Preparation" data-price="2000">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq4GEkHktAK4tcOXyoud-ChkJQRZj206JbvfQc2IZ2qFb_KFPCmOgMSXJTnQFz4-qQpVQ&usqp=CAU" alt="Service 2">
+                <div class="image-description">Meal Preparation: Ensuring healthy meals and snacks.</div>
+                <div class="price">₹2000 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Overnight Babysitting" data-price="2000">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSliXokKgFjtVYwqGqFBL-08_qnnxrha7KlaU5veT7uTT78ksbgfotIY5ycrTBkrubaNhI&usqp=CAU" alt="Service 3">
+                <div class="image-description">Overnight Babysitting: Reliable care for your children at night.</div>
+                <div class="price">₹2000 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Educational Activities" data-price="2000">
+                <img src="https://media.istockphoto.com/id/1457639282/photo/portrait-of-dark-haired-mother-and-daughter-playing-with-toys-on-the-floor-mother-holding.jpg?s=612x612&w=0&k=20&c=J8z0vJ5bNjoM40QQ34n9nVSBe4I7N2T4a492ZNC-3IQ=" alt="Service 4">
+                <div class="image-description">Educational Activities: Helping with homework and learning.</div>
+                <div class="price">₹2000 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Outdoor Supervision" data-price="2000">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcpwOhz8usfVenL68SwmLLyVz37cFXxv4dDpwZfSnFf7K0rSbJoxnwvF3fmDmAyH7zQsQ&usqp=CAU" alt="Service 5">
+                <div class="image-description">Outdoor Supervision: Safe and fun outdoor play.</div>
+                <div class="price">₹2000 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Infant Care" data-price="2000">
+                <img src="https://new-cdn.mamamia.com.au/mamamia-pwa.appspot.com/cms_images/variations/7819.999999999999x5213.333333333332-648810151346.jpg" alt="Service 6">
+                <div class="image-description">Infant Care: Special care for newborns and toddlers.</div>
+                <div class="price">₹2000 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Emergency Babysitting" data-price="2000">
+                <img src="https://deax38zvkau9d.cloudfront.net/prod/assets/images/uploads/services/1667549065babysitting-at-home-service.webp?f=webp&w=768" alt="Service 7">
+                <div class="image-description">Emergency Babysitting: Last-minute babysitting needs covered.</div>
+                <div class="price">₹2000 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Special Needs Care" data-price="2000">
+                <img src="https://5.imimg.com/data5/SELLER/Default/2024/7/437632414/YM/PD/OV/70619912/baby-sitting-service.png" alt="Service 8">
+                <div class="image-description">Special Needs Care: Trained professionals for special children.</div>
+                <div class="price">₹2000 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Holiday Babysitting" data-price="2000">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRclchetNd0mnG8x6PQxGISo0rcliQ8nn0QjjiKJWAAhXDUjJ92RVdqXE-G551lZlk7Ke4&usqp=CAU" alt="Service 9">
+                <div class="image-description">Holiday Babysitting: Available during festive seasons.</div>
+                <div class="price">₹2000 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+            <div class="image-container" data-name="Pet-Friendly Babysitting" data-price="2000">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt3eVzKoek3W1ueO8f0PudcmvYN_wuWMK5MGzOmn3VYQN3zP5oTnLs-D9oo6j0z7Zh0Qg&usqp=CAU" alt="Service 10">
+                <div class="image-description">Pet-Friendly Babysitting: Care for kids and pets together.</div>
+                <div class="price">₹2000 per hour</div>
+                <a href="#" class="book-btn">Book Now</a>
+            </div>
+        </div>
+        <a href="dd.html" class="back-btn" style="display: block; width: 150px; margin: 20px auto; padding: 10px 15px; text-align: center; background-color: #0c2461; color: white; text-decoration: none; border-radius: 5px;">← Back to Home</a>
+    </div>
+
+    </div>
+ <footer>
+        <p>&copy; 2025 HouseKeeping. All rights reserved.</p>
+    </footer>
+
+    <!-- Additional Footer Section -->
+    <div class="footer-extra">
+        <div>
+            <h3>Support</h3>
+            <p>Email: <a href="mailto:support@cksk.com">support@cksk.com</a></p>
+        </div>
+
+        <div>
+            <h3>Main Office</h3>
+            <p>Vignan's Nirula institute of Technolopgy and science for Women
+<br>
+Pedapalakaluru,Guntur.</p>
+        </div>
+
+        <div>
+            <h3>Apps</h3>
+            <p><a href="#">iPhone App</a> | <a href="#">Android App</a></p>
+        </div>
+
+        <div>
+            <h3>Helpful Links</h3>
+            <p><a href="dd.html">Services</a></p>
+            <p><a href="aboutus.html">How it Works</a></p>
+            <p><a href="aboutus.html">About</a></p>
+            <p><a href="submit.html">Contact</a></p>
+            <p><a href="#">Join Us</a></p>
+            <p><a href="#login">Login</a></p>
+        </div>
+    </div>
+<script>
+        let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+function updateCartCount() {
+  document.querySelector(".cart-count").innerText = cart.length;
+}
+
+updateCartCount();
+
+document.querySelectorAll(".book-btn").forEach(button => {
+  button.addEventListener("click", function (e) {
+    e.preventDefault();
+    let container = this.closest(".image-container");
+    let serviceName = container.getAttribute("data-name");
+    let price = parseInt(container.getAttribute("data-price"));
+
+    let service = {
+      name: serviceName,
+      price: price,
+      qty: 1
+    };
+
+    cart.push(service);
+    localStorage.setItem("cart", JSON.stringify(cart));
+    updateCartCount();
+    alert(`${serviceName} added to cart!`);
+  });
+});
+</script>
+</body>
+
+</html>
